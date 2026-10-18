@@ -1,6 +1,3 @@
-## Hi :)
-
-
 **Tech Stack**
 
 <p align="left">
