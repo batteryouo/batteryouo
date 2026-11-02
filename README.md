@@ -1,22 +1,35 @@
 Hi, Battery here! 🪫
 
-**Tech Stack**
+## Projects
+
+Explore my [public repositories](https://github.com/batteryouo?tab=repositories) for projects and code.
+
+## Tech Stack
+
+**Languages**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,rust,java,python,git,ros,linux,discord" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,rust,java,python" alt="Languages: C, C++, Rust, Java, and Python" />
 </p>
 
-**GitHub Stats**
+**Tools &amp; Platforms**
 
 <p align="left">
-  <img src="https://github-stats-extended.vercel.app/api?username=batteryouo&show_icons=true&theme=dark&hide_border=true" width="50%" />
+  <img src="https://skillicons.dev/icons?i=git,ros,linux,discord" alt="Tools and platforms: Git, ROS, Linux, and Discord" />
 </p>
 
-**Top Language**
+## GitHub Stats
+
 <p align="left">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=batteryouo&theme=dark&hide_border=true" width="40%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=batteryouo&show_icons=true&theme=dark&hide_border=true" width="480" alt="Battery's GitHub activity statistics" />
+</p>
+
+### Top Languages
+
+<p align="left">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=batteryouo&theme=dark&hide_border=true" width="420" alt="Most used languages in Battery's GitHub repositories" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=batteryouo&style=flat&color=grey" alt="visitor count" width="10%"/>
+  <img src="https://komarev.com/ghpvc/?username=batteryouo&style=flat&color=grey" alt="GitHub profile visitor count" />
 </p>
