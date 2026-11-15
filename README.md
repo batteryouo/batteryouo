@@ -1,5 +1,14 @@
 Hi, Battery here! 🪫
 
+## Currently Working On
+
+I'm currently developing these projects:
+
+- [NoCapKVM](https://github.com/batteryouo/NoCapKVM)
+- [HyprLandBattery](https://github.com/batteryouo/HyprLandBattery)
+- [BMI160-Jetson](https://github.com/batteryouo/BMI160-Jetson)
+- [FleetSim](https://github.com/batteryouo/FleetSim)
+
 ## Projects
 
 Explore my [public repositories](https://github.com/batteryouo?tab=repositories) for projects and code.
