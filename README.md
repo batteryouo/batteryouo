@@ -18,7 +18,21 @@ Explore my [public repositories](https://github.com/batteryouo?tab=repositories)
 **Languages**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,rust,java,python" alt="Languages: C, C++, Rust, Java, and Python" />
+  <a href="https://github.com/batteryouo?tab=repositories&amp;language=c">
+    <img src="https://skillicons.dev/icons?i=c" alt="View my C projects" width="48" height="48" />
+  </a>
+  <a href="https://github.com/batteryouo?tab=repositories&amp;language=c%2B%2B">
+    <img src="https://skillicons.dev/icons?i=cpp" alt="View my C++ projects" width="48" height="48" />
+  </a>
+  <a href="https://github.com/batteryouo?tab=repositories&amp;language=rust">
+    <img src="https://skillicons.dev/icons?i=rust" alt="View my Rust projects" width="48" height="48" />
+  </a>
+  <a href="https://github.com/batteryouo?tab=repositories&amp;language=java">
+    <img src="https://skillicons.dev/icons?i=java" alt="View my Java projects" width="48" height="48" />
+  </a>
+  <a href="https://github.com/batteryouo?tab=repositories&amp;language=python">
+    <img src="https://skillicons.dev/icons?i=python" alt="View my Python projects" width="48" height="48" />
+  </a>
 </p>
 
 **Tools &amp; Platforms**
