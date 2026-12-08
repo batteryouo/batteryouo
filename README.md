@@ -1,4 +1,4 @@
-Hi, Battery here! 🪫
+Hi, Battery here. 🪫
 
 ## Currently Working On
 
