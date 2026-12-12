@@ -1,4 +1,4 @@
-Hi, Battery here. 🪫
+Hi, Battery here. (Low Battery right now. 🤡)🪫
 
 ## Currently Working On
 
