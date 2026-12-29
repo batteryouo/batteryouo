@@ -27,10 +27,6 @@ Explore my [public repositories](https://github.com/batteryouo?tab=repositories)
   </a>
   <a href="https://github.com/batteryouo?tab=repositories&amp;language=rust">
     <img src="https://skillicons.dev/icons?i=rust" alt="View my Rust projects" width="48" height="48" />
-  </a>
-  <a href="https://github.com/batteryouo?tab=repositories&amp;language=java">
-    <img src="https://skillicons.dev/icons?i=java" alt="View my Java projects" width="48" height="48" />
-  </a>
   <a href="https://github.com/batteryouo?tab=repositories&amp;language=python">
     <img src="https://skillicons.dev/icons?i=python" alt="View my Python projects" width="48" height="48" />
   </a>
